@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "chai": "^6.2.0",
+    "mocha": "^11.7.4"
+  },
+  "name": "logica-e-programacao",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "mocha"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JulianaBatista0807/logica-e-programacao.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JulianaBatista0807/logica-e-programacao/issues"
+  },
+  "homepage": "https://github.com/JulianaBatista0807/logica-e-programacao#readme"
+}
